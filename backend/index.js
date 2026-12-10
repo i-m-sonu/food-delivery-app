@@ -2,7 +2,6 @@ const express = require("express");
 const mongoose = require("mongoose");
 const bodyParser = require("body-parser");
 const cors = require("cors");
-const stripe = require("stripe")("sk_test_51PAR0XSGBiTyUFoFow7Ji8kxFanBeeHyKRBjvGwKDC0t4qGrQH8uKbcN6BgeDDqWApjnsDC7vLgV6GofL5I1Wr3I00RcLJQgoV");
 
 const connection = require("./app");
 connection();
